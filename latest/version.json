@@ -1,12 +1,11 @@
 {
-  "version": "1.5",
-  "versionCode": 6,
+  "version": "1.6",
+  "versionCode": 7,
   "publishedAt": "2026-12-29",
   "downloadUrl": "https://github.com/Welling-07/timetable/raw/main/latest/TimetableMonitor.apk",
   "releasePage": "https://github.com/Welling-07/timetable/tree/main/releases",
   "notes": [
-    "一周课表支持左右滑动切换上一周 / 下一周，边界有提示。",
-    "网格课表：节次时间轴 + 周一到周日列，课程按节次合并为彩色色块。",
-    "可切换指定周或查看全部周，显示对应日期并高亮当天。"
+    "“关于”页新增“检查更新”：发现新版后可一键跳转浏览器下载安装。",
+    "一周课表支持左右滑动切换周次，采用网格色块布局。"
   ]
 }
